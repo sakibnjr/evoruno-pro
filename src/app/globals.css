@@ -1,26 +1,150 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #060914;
+  --foreground: #f5f7ff;
+  --card: #101629;
+  --card-foreground: #f5f7ff;
+  --muted: #172038;
+  --muted-foreground: #a7b0c5;
+  --dim: #64748b;
+  --primary: #4f7cff;
+  --primary-hover: #3b68eb;
+  --primary-foreground: #ffffff;
+  --secondary: #7c5cfc;
+  --secondary-foreground: #ffffff;
+  --accent: #00e5ff;
+  --accent-foreground: #060914;
+  --border: rgba(255, 255, 255, 0.1);
+  --light-section: #f5f7fb;
+  --light-section-text: #080b16;
+  --light-card: #ffffff;
+  --light-muted: #5c657a;
+  --light-border: #e2e7f2;
+  --light-icon-bg: #e8efff;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-dim: var(--dim);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-light-section: var(--light-section);
+  --color-light-section-text: var(--light-section-text);
+  --color-light-card: var(--light-card);
+  --color-light-muted: var(--light-muted);
+  --color-light-border: var(--light-border);
+  --color-light-icon-bg: var(--light-icon-bg);
+  --font-sans: var(--font-plus-jakarta), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+@media (pointer: fine) {
+  html {
+    overscroll-behavior: none;
   }
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-tap-highlight-color: rgba(79, 124, 255, 0.18);
+}
+
+.hero-radial-glow {
+  background:
+    radial-gradient(
+      ellipse 52% 45% at 50% 34%,
+      rgba(79, 124, 255, 0.14) 0%,
+      rgba(0, 229, 255, 0.04) 48%,
+      rgba(6, 9, 20, 0) 76%
+    );
+}
+
+.hero-bottom-aurora {
+  background:
+    radial-gradient(
+      ellipse 58% 72% at 50% 100%,
+      rgba(79, 124, 255, 0.52) 0%,
+      rgba(0, 229, 255, 0.22) 38%,
+      rgba(6, 9, 20, 0) 74%
+    );
+}
+
+.hero-3d-stage {
+  perspective: 1400px;
+}
+
+.hero-3d-card {
+  transform-style: preserve-3d;
+  box-shadow:
+    0 35px 70px -15px rgba(6, 9, 20, 0.65),
+    0 18px 36px -12px rgba(79, 124, 255, 0.28),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22);
+}
+
+.hero-3d-stat {
+  box-shadow:
+    0 10px 24px -10px rgba(0, 0, 0, 0.65),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.12);
+}
+
+.hero-3d-float {
+  box-shadow:
+    0 22px 44px -12px rgba(6, 9, 20, 0.72),
+    0 8px 20px -6px rgba(79, 124, 255, 0.35),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.2);
+}
+
+.hero-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(ellipse 80% 70% at 50% 45%, black 30%, transparent 80%);
+}
+
+.cta-wave-glow {
+  background:
+    radial-gradient(ellipse 80% 70% at 75% 45%, rgba(59, 110, 255, 0.45) 0%, rgba(30, 64, 175, 0.22) 45%, rgba(6, 9, 20, 0) 78%),
+    radial-gradient(ellipse 55% 60% at 28% 82%, rgba(79, 124, 255, 0.25) 0%, rgba(6, 9, 20, 0) 70%);
+}
+
+.process-connector {
+  background: linear-gradient(90deg, rgba(79, 124, 255, 0.45), rgba(0, 229, 255, 0.2), rgba(79, 124, 255, 0.12));
+}
+
+.card-shadow-light {
+  box-shadow: 0 12px 36px -14px rgba(15, 23, 42, 0.08), 0 2px 8px -2px rgba(15, 23, 42, 0.04);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
 }
