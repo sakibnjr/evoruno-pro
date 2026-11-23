@@ -5,6 +5,7 @@ import { Container } from '@/_components/layout/Container';
 import { ServicesSection } from '@/_components/sections/ServicesSection';
 import { ProcessSection } from '@/_components/sections/ProcessSection';
 import { CtaSection } from '@/_components/sections/CtaSection';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 
 export const metadata: Metadata = {
   title: 'Services | Evoruno | Websites, Apps & Online Growth',
@@ -19,9 +20,7 @@ export default function ServicesPage() {
       <main id="main-content" className="flex-1">
         <section className="py-16 sm:py-20">
           <Container>
-            <p className="text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
-              OUR SERVICES
-            </p>
+            <SectionEyebrow label="OUR SERVICES" tone="dark" />
             <h1 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl">
               Websites, Apps &amp; Tools That Help You Sell More.
             </h1>

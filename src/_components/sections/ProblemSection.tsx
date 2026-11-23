@@ -1,5 +1,6 @@
 import { Container } from '@/_components/layout/Container';
 import { ScrollStagger } from '@/_components/motion/ScrollStagger';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 
 export function ProblemSection() {
   return (
@@ -76,12 +77,9 @@ export function ProblemSection() {
         <Container className="relative z-10">
           <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <p
-                data-stagger-item
-                className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground"
-              >
-                WHY IT MATTERS
-              </p>
+              <div data-stagger-item>
+                <SectionEyebrow label="WHY IT MATTERS" tone="dark" />
+              </div>
               <h2
                 data-split-heading
                 className="mt-3 font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance text-foreground sm:text-4xl"

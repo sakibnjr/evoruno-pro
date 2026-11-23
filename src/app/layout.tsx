@@ -22,9 +22,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: 'Evoruno | Websites & Apps That Bring You Customers',
+  title: 'Evoruno | Everything You Need to Grow Online',
   description:
-    'We design and build fast, easy-to-use websites, online stores, and mobile apps | Helping customers find your business on Google.',
+    'Websites, mobile apps, online stores, Google ranking, and smart automation built to bring your business more customers.',
 };
 
 export default function RootLayout({

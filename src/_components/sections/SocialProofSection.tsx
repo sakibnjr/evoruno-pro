@@ -3,6 +3,7 @@ import { BenefitsMarqueeStrip } from '@/_components/motion/BenefitsMarqueeStrip'
 import { ScrollStagger } from '@/_components/motion/ScrollStagger';
 import { HeroBottomPreview } from '@/_components/sections/HeroBottomPreview';
 import { ProjectsCarousel } from '@/_components/sections/ProjectsCarousel';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 import { METRICS, PROJECTS } from '@/data/landing';
 
 export function SocialProofSection() {
@@ -17,12 +18,9 @@ export function SocialProofSection() {
         <ScrollStagger className="pb-20 sm:pb-24">
           <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <p
-                data-stagger-item
-                className="text-xs font-medium uppercase tracking-[0.2em] text-light-muted"
-              >
-                OUR RECENT WORK
-              </p>
+              <div data-stagger-item>
+                <SectionEyebrow label="OUR RECENT WORK" tone="light" />
+              </div>
               <h2
                 data-split-heading
                 className="mt-3 font-display text-3xl font-semibold leading-[1.14] tracking-[-0.02em] text-balance text-light-section-text sm:text-4xl"

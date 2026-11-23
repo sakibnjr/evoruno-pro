@@ -9,7 +9,7 @@ export function NavLinks() {
   const pathname = usePathname();
 
   return (
-    <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-8">
+    <nav aria-label="Primary navigation" className="hidden md:flex items-center gap-6">
       {NAV_ITEMS.map((item) => {
         const isActive =
           item.href === '/'

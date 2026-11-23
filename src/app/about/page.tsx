@@ -3,6 +3,7 @@ import { Footer } from '@/_components/layout/Footer';
 import { Navbar } from '@/_components/layout/Navbar';
 import { Container } from '@/_components/layout/Container';
 import { CtaSection } from '@/_components/sections/CtaSection';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 import { EVORUNO_PILLARS } from '@/data/landing';
 
 export const metadata: Metadata = {
@@ -18,9 +19,7 @@ export default function AboutPage() {
       <main id="main-content" className="flex-1">
         <section className="py-16 sm:py-20">
           <Container>
-            <p className="text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
-              ABOUT EVORUNO
-            </p>
+            <SectionEyebrow label="ABOUT EVORUNO" tone="dark" />
             <h1 className="mt-4 max-w-2xl font-display text-4xl font-semibold leading-[1.1] tracking-tight text-balance text-foreground sm:text-5xl">
               Helping Good Businesses Win More Customers Online.
             </h1>

@@ -28,11 +28,11 @@ export function HeroSideWings() {
               Fast &amp; Mobile Ready
             </span>
             <p className="mt-2 font-display text-xs font-semibold leading-snug text-foreground">
-              Clean Design Built for Customer Trust
+              Get More Calls &amp; Bookings
             </p>
             <div className="mt-2.5 flex items-center justify-between">
               <span className="rounded-full bg-primary px-2.5 py-0.5 text-[9px] font-semibold text-primary-foreground">
-                Book Online
+                Book Now
               </span>
               <span className="text-[10px] font-medium text-accent">0.8s Load</span>
             </div>
@@ -59,14 +59,16 @@ export function HeroSideWings() {
             <span className="h-2 w-2 rounded-full bg-accent" />
           </div>
 
-          <div className="rounded-xl bg-gradient-to-br from-primary to-secondary p-3 text-primary-foreground">
-            <p className="text-[9px] uppercase tracking-wider opacity-85">Mobile App</p>
-            <p className="mt-1 font-display text-xs font-semibold leading-snug">
-              Order &amp; Booking Confirmed
+          <div className="rounded-xl border border-primary/30 bg-background/85 p-3 text-foreground">
+            <span className="inline-block rounded-full bg-primary/20 px-2 py-0.5 text-[9px] font-semibold text-accent">
+              Mobile App
+            </span>
+            <p className="mt-2 font-display text-xs font-semibold leading-snug text-foreground">
+              1-Tap Orders &amp; Alerts
             </p>
-            <div className="mt-2 inline-flex items-center gap-1 rounded-full bg-background/20 px-2 py-0.5 text-[9px]">
-              <CheckIcon className="h-2.5 w-2.5" />
-              <span>Instant Alert</span>
+            <div className="mt-2.5 inline-flex items-center gap-1 rounded-full border border-border/70 bg-card px-2 py-0.5 text-[9px] text-muted-foreground">
+              <CheckIcon className="h-2.5 w-2.5 text-accent" />
+              <span>24/7 Active</span>
             </div>
           </div>
 

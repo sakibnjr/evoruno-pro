@@ -3,6 +3,7 @@ import { ContactForm } from '@/_components/forms/ContactForm';
 import { Container } from '@/_components/layout/Container';
 import { Footer } from '@/_components/layout/Footer';
 import { Navbar } from '@/_components/layout/Navbar';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 
 export const metadata: Metadata = {
   title: 'Contact | Evoruno | Start Your Project',
@@ -18,9 +19,7 @@ export default function ContactPage() {
         <Container>
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
             <div className="lg:col-span-5">
-              <p className="text-xs font-medium uppercase tracking-[0.22em] text-muted-foreground">
-                LET&rsquo;S TALK
-              </p>
+              <SectionEyebrow label="LET'S TALK" tone="dark" />
               <h1 className="mt-4 font-display text-4xl font-semibold leading-[1.12] tracking-tight text-balance text-foreground sm:text-5xl">
                 Tell Us What You Want to Build.
               </h1>

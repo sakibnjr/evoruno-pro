@@ -3,6 +3,7 @@ import { Container } from '@/_components/layout/Container';
 import { CtaMotion } from '@/_components/motion/CtaMotion';
 import { Magnetic } from '@/_components/motion/Magnetic';
 import { LinkButton } from '@/_ui/button';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 
 export function CtaSection() {
   return (
@@ -62,12 +63,9 @@ export function CtaSection() {
         <Container className="relative z-20 pt-6 sm:pt-10">
           <div className="grid grid-cols-1 items-end gap-10 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <p
-                data-cta-item
-                className="text-[11px] font-medium uppercase tracking-[0.2em] text-muted-foreground"
-              >
-                READY TO GROW YOUR BUSINESS?
-              </p>
+              <div data-cta-item>
+                <SectionEyebrow label="READY TO GROW YOUR BUSINESS?" tone="dark" />
+              </div>
               <h2
                 data-cta-split
                 className="mt-3.5 font-display text-3xl font-medium leading-[1.16] tracking-[-0.02em] text-balance text-foreground sm:text-4xl lg:text-[42px]"

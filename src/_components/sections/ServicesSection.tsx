@@ -1,6 +1,7 @@
 import { ServiceCard } from '@/_components/cards/ServiceCard';
 import { Container } from '@/_components/layout/Container';
 import { ServicesScrollMotion } from '@/_components/motion/ServicesScrollMotion';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 import { SERVICES } from '@/data/landing';
 
 export function ServicesSection() {
@@ -13,19 +14,16 @@ export function ServicesSection() {
         <Container>
           <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
             <div className="lg:col-span-6">
-              <p
-                data-services-header
-                className="text-xs font-medium uppercase tracking-[0.2em] text-light-muted"
-              >
-                HOW WE HELP YOU
-              </p>
+              <div data-services-header>
+                <SectionEyebrow label="HOW WE HELP YOU" tone="light" />
+              </div>
               <h2
                 data-services-heading
                 className="mt-3 font-display text-3xl font-semibold leading-[1.14] tracking-[-0.02em] text-balance text-light-section-text sm:text-4xl"
               >
-                Everything You Need
+                All the Services Built
                 <br />
-                to Grow Online.
+                to Grow Your Business.
               </h2>
             </div>
 

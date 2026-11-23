@@ -24,18 +24,18 @@ export function HeroSection() {
               data-hero-split
               className="font-display text-4xl font-semibold leading-[1.08] tracking-[-0.025em] text-balance text-foreground sm:text-5xl lg:text-6xl"
             >
-              Websites &amp; Apps That
+              Everything You Need
               <br />
-              Bring You Customers.
+              to Grow Online.
             </h1>
 
             <p
               data-hero-fade
               className="mt-5 max-w-xl text-sm leading-relaxed text-pretty text-muted-foreground sm:text-base"
             >
-              We design and build fast, easy-to-use websites and mobile apps,
-              and help people find your business on Google so you get more
-              calls, bookings, and sales.
+              From websites, online stores, and mobile apps to Google ranking
+              and smart automation, we build everything your business needs to
+              get more calls, bookings, and sales.
             </p>
 
             <div

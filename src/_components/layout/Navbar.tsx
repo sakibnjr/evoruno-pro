@@ -16,12 +16,16 @@ export function Navbar() {
         Skip to main content
       </a>
 
-      <Container className="flex h-20 items-center justify-between">
-        <Logo />
+      <Container className="flex h-20 items-center justify-between md:grid md:grid-cols-3">
+        <div className="hidden md:flex md:justify-self-start">
+          <NavLinks />
+        </div>
 
-        <NavLinks />
+        <div className="md:justify-self-center">
+          <Logo />
+        </div>
 
-        <div className="flex items-center gap-3">
+        <div className="flex items-center gap-3 md:justify-self-end">
           <Magnetic strength={0.22} className="hidden sm:inline-flex">
             <Link
               href="/contact"
