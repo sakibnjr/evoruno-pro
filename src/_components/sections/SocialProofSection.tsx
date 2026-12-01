@@ -1,5 +1,4 @@
 import { Container } from '@/_components/layout/Container';
-import { BenefitsMarqueeStrip } from '@/_components/motion/BenefitsMarqueeStrip';
 import { ScrollStagger } from '@/_components/motion/ScrollStagger';
 import { HeroBottomPreview } from '@/_components/sections/HeroBottomPreview';
 import { ProjectsCarousel } from '@/_components/sections/ProjectsCarousel';
@@ -10,30 +9,25 @@ export function SocialProofSection() {
   return (
     <section
       id="work"
-      className="relative scroll-mt-24 bg-light-section pt-6 text-light-section-text"
+      className="relative scroll-mt-24 bg-light-section pt-6 pb-20 text-light-section-text sm:pb-24"
     >
       <Container>
         <HeroBottomPreview />
 
-        <ScrollStagger className="pb-20 sm:pb-24">
-          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <div data-stagger-item>
-                <SectionEyebrow label="OUR RECENT WORK" tone="light" />
-              </div>
-              <h2
-                data-split-heading
-                className="mt-3 font-display text-3xl font-semibold leading-[1.14] tracking-[-0.02em] text-balance text-light-section-text sm:text-4xl"
-              >
-                Real Businesses.
-                <br />
-                Real Results.
-              </h2>
+        <ScrollStagger>
+          <div className="border-b border-light-border pb-8">
+            <div data-stagger-item>
+              <SectionEyebrow label="OUR RECENT WORK" tone="light" />
             </div>
-
+            <h2
+              data-split-heading
+              className="mt-4 w-full font-display text-3xl font-semibold leading-[1.14] tracking-[-0.02em] text-light-section-text sm:text-4xl"
+            >
+              Real Businesses. Real Results.
+            </h2>
             <p
               data-stagger-item
-              className="text-sm leading-relaxed text-pretty text-light-muted lg:col-span-5 lg:col-start-8 lg:pt-6"
+              className="mt-3 w-full text-sm leading-relaxed text-light-muted sm:text-[15px]"
             >
               From local shops to growing companies, we build websites and apps
               that look great, work smoothly, and help our clients win more
@@ -44,8 +38,6 @@ export function SocialProofSection() {
           <ProjectsCarousel metrics={METRICS} projects={PROJECTS} />
         </ScrollStagger>
       </Container>
-
-      <BenefitsMarqueeStrip />
     </section>
   );
 }

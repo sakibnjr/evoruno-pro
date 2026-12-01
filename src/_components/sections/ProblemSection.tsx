@@ -10,7 +10,7 @@ export function ProblemSection() {
           aria-hidden="true"
           className="pointer-events-none absolute inset-y-0 right-0 hidden w-1/2 lg:block"
         >
-          <div className="absolute inset-0 z-10 bg-gradient-to-r from-background via-background/45 to-transparent" />
+          <div className="absolute inset-0 z-10 bg-gradient-to-r from-background via-background/75 to-background/30" />
           <div
             data-parallax-y="22"
             className="absolute right-10 top-1/2 h-80 w-80 -translate-y-1/2 rounded-full bg-primary/12 blur-3xl"
@@ -18,22 +18,22 @@ export function ProblemSection() {
 
           <div
             data-parallax-y="-20"
-            className="absolute right-24 top-14 z-10"
+            className="absolute right-24 top-10 z-10"
           >
             <div
               data-float-node
-              className="rounded-lg border border-border/70 bg-card/75 px-3 py-1.5 text-[11px] font-medium text-muted-foreground backdrop-blur-sm"
+              className="rounded-lg border border-border/70 bg-card/80 px-3 py-1.5 text-[11px] font-medium text-muted-foreground backdrop-blur-sm"
             >
               Customer Trust <span className="ml-1 text-accent">Instant</span>
             </div>
           </div>
           <div
             data-parallax-y="18"
-            className="absolute right-14 bottom-16 z-10"
+            className="absolute right-14 bottom-10 z-10"
           >
             <div
               data-float-node
-              className="rounded-lg border border-border/70 bg-card/75 px-3 py-1.5 text-[11px] font-medium text-muted-foreground backdrop-blur-sm"
+              className="rounded-lg border border-border/70 bg-card/80 px-3 py-1.5 text-[11px] font-medium text-muted-foreground backdrop-blur-sm"
             >
               Google Visibility <span className="ml-1 text-primary">Top Results</span>
             </div>
@@ -43,7 +43,7 @@ export function ProblemSection() {
             data-parallax-y="-12"
             viewBox="0 0 560 380"
             fill="none"
-            className="h-full w-full object-cover opacity-90"
+            className="h-full w-full object-cover opacity-55"
           >
             <g className="stroke-muted-foreground/20" strokeWidth="1" strokeDasharray="3 4">
               <path d="M290 85H365L395 110" />
@@ -74,34 +74,27 @@ export function ProblemSection() {
           </svg>
         </div>
 
-        <Container className="relative z-10">
-          <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <div data-stagger-item>
-                <SectionEyebrow label="WHY IT MATTERS" tone="dark" />
-              </div>
-              <h2
-                data-split-heading
-                className="mt-3 font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance text-foreground sm:text-4xl"
-              >
-                Is Your Old Website
-                <br />
-                Costing You
-                <br />
-                New Customers?
-              </h2>
-            </div>
-
-            <p
-              data-scrub-words
-              className="text-sm leading-relaxed text-pretty text-foreground/90 lg:col-span-5 lg:col-start-8"
-            >
-              If your website is slow, hard to read on a phone, or invisible on
-              Google, people leave and buy from your competitors instead. We fix
-              that by giving your business a modern, trustworthy website that
-              turns visitors into real customers.
-            </p>
+        <Container className="relative z-20">
+          <div data-stagger-item>
+            <SectionEyebrow label="WHY IT MATTERS" tone="dark" />
           </div>
+
+          <h2
+            data-split-heading
+            className="mt-4 w-full font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-foreground sm:text-4xl"
+          >
+            Is Your Old Website Costing You New Customers?
+          </h2>
+
+          <p
+            data-scrub-words
+            className="mt-4 w-full text-sm leading-relaxed text-foreground/90 sm:text-base"
+          >
+            If your website is slow, hard to read on a phone, or invisible on
+            Google, people leave and buy from your competitors instead. We fix
+            that by giving your business a modern, trustworthy website that
+            turns visitors into real customers.
+          </p>
         </Container>
       </ScrollStagger>
     </section>

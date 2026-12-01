@@ -9,24 +9,27 @@ export function FaqSection() {
     <section className="bg-light-section py-20 text-light-section-text sm:py-24">
       <Container>
         <ScrollStagger>
-          <div className="grid grid-cols-1 gap-12 lg:grid-cols-12">
-            <div className="lg:col-span-5">
-              <div data-stagger-item>
-                <SectionEyebrow label="COMMON QUESTIONS" tone="light" />
-              </div>
-              <h2
-                data-split-heading
-                className="mt-3 font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance text-light-section-text sm:text-4xl"
-              >
-                Got Questions?
-                <br />
-                Simple Answers.
-              </h2>
+          <div className="border-b border-light-border pb-8">
+            <div data-stagger-item>
+              <SectionEyebrow label="COMMON QUESTIONS" tone="light" />
             </div>
+            <h2
+              data-split-heading
+              className="mt-4 w-full font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-light-section-text sm:text-4xl"
+            >
+              Got Questions? Simple Answers.
+            </h2>
+            <p
+              data-stagger-item
+              className="mt-3 w-full text-sm leading-relaxed text-light-muted sm:text-[15px]"
+            >
+              Clear answers about pricing, timelines, updates, and ongoing
+              support so you know exactly what to expect before starting.
+            </p>
+          </div>
 
-            <div data-stagger-item className="lg:col-span-6 lg:col-start-7">
-              <Accordion items={FAQS} />
-            </div>
+          <div data-stagger-item className="mt-8">
+            <Accordion items={FAQS} />
           </div>
         </ScrollStagger>
       </Container>

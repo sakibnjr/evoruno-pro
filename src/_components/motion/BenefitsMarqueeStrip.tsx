@@ -59,15 +59,15 @@ export function BenefitsMarqueeStrip() {
         return (
           <div
             key={`${isDuplicate ? 'dup' : 'main'}-${benefit.key}`}
-            className="inline-flex shrink-0 items-center gap-2.5 text-foreground"
+            className="inline-flex shrink-0 items-center gap-2.5 text-light-section-text"
           >
-            <span className="flex h-7 w-7 items-center justify-center rounded-full border border-primary/30 bg-card text-accent">
+            <span className="flex h-7 w-7 items-center justify-center rounded-full bg-light-icon-bg text-primary">
               <Icon className="h-3.5 w-3.5" />
             </span>
-            <span className="whitespace-nowrap text-[13px] font-medium tracking-tight text-muted-foreground">
+            <span className="whitespace-nowrap text-[13px] font-medium tracking-tight text-light-section-text">
               {benefit.name}
             </span>
-            <span aria-hidden="true" className="ml-5 h-1 w-1 rounded-full bg-border sm:ml-8" />
+            <span aria-hidden="true" className="ml-5 h-1 w-1 rounded-full bg-light-border sm:ml-8" />
           </div>
         );
       })}
@@ -78,15 +78,15 @@ export function BenefitsMarqueeStrip() {
     <div
       onMouseEnter={() => tweenRef.current?.pause()}
       onMouseLeave={() => tweenRef.current?.play()}
-      className="relative w-full overflow-hidden border-y border-border/70 bg-background py-4"
+      className="relative w-full overflow-hidden border-y border-light-border bg-light-card/95 py-4"
     >
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-background to-transparent sm:w-28"
+        className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-light-section to-transparent sm:w-28"
       />
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-background to-transparent sm:w-28"
+        className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-light-section to-transparent sm:w-28"
       />
 
       <div ref={trackRef} className="flex w-max items-center will-change-transform">

@@ -6,6 +6,7 @@ import {
   LaunchIcon,
   PlanIcon,
 } from '@/_components/icons/UiIcons';
+import { SectionEyebrow } from '@/_ui/eyebrow';
 import { PROCESS_STEPS } from '@/data/landing';
 
 const PROCESS_ICON_MAP = {
@@ -20,44 +21,26 @@ export function ProcessSection() {
     <section className="bg-background py-24 text-foreground sm:py-28">
       <Container>
         <ProcessMotion>
-          <div className="grid grid-cols-1 items-start gap-6 lg:grid-cols-12">
-            <div className="lg:col-span-6">
-              <div className="flex items-center gap-2.5">
-                <svg
-                  viewBox="0 0 24 24"
-                  fill="none"
-                  aria-hidden="true"
-                  className="h-4 w-4 text-primary"
-                >
-                  <path
-                    data-process-morph
-                    d="M12,3 A9,9 0 1,1 11.99,3 Z"
-                    stroke="currentColor"
-                    strokeWidth="1.8"
-                    strokeLinejoin="round"
-                  />
-                </svg>
-                <p className="text-xs font-medium uppercase tracking-[0.2em] text-muted-foreground">
-                  HOW IT WORKS
-                </p>
-              </div>
-              <h2
-                data-process-heading
-                className="mt-3 font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-balance text-foreground sm:text-4xl"
-              >
-                Four Simple Steps
-                <br />
-                to Launch.
-              </h2>
-            </div>
-
-            <p className="text-sm leading-relaxed text-pretty text-muted-foreground lg:col-span-5 lg:col-start-8 lg:pt-6">
+          <div className="border-b border-border/60 pb-8">
+            <SectionEyebrow
+              label="HOW IT WORKS"
+              tone="dark"
+              morphId="data-process-morph"
+              autoMorph={false}
+            />
+            <h2
+              data-process-heading
+              className="mt-4 w-full font-display text-3xl font-semibold leading-[1.15] tracking-[-0.02em] text-foreground sm:text-4xl"
+            >
+              Four Simple Steps to Launch.
+            </h2>
+            <p className="mt-3 w-full text-sm leading-relaxed text-muted-foreground sm:text-[15px]">
               No confusing tech talk or hidden costs. We guide you step by step
               from your first idea to launch day and beyond.
             </p>
           </div>
 
-          <div className="relative mt-16 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+          <div className="relative mt-14 grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
             <div
               data-process-line
               aria-hidden="true"
